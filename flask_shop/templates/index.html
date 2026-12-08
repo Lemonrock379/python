@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mystyle.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>My Online Store</h1>
+        <p>รายการสินค้าของเรา</p>
+    </header>
+        <h1>Products</h1>
+    <section>
+        <div>
+        <section class="product img">
+            <img src="{{ url_for('static', filename='imgs/headphone.png') }}" alt="สินค้า 1">
+            <h3>หูฟังไร้สาย คุณภาพสูง</h3>
+            <p>รหัสสินค้า: 1</p>
+            <p>หูฟังไร้สายพร้อมระบบตัดเสียงรบกวน</p>
+            <h3>฿2,500</h3>
+            <a href="" class="button">ดูรายละเอียด</a>
+        </section>
+        
+        <section class="product img">
+            <img src="{{ url_for('static', filename='imgs/notebook.png') }}" alt="สินค้า 2">
+            <h3>โน้ตบุ๊ค</h3>
+            <p>รหัสสินค้า: 2</p>
+            <p>โน้ตบุ๊คสเปคสูง</p>
+            <h3>฿30,000</h3>
+        <a href="" class="button">ดูรายละเอียด</a>
+        </section>
+
+        <section class="product img">
+            <img src="{{ url_for('static', filename='imgs/smartphone.png') }}" alt="สินค้า 3">
+            <h3>สมาร์ทโฟน</h3>
+            <p>รหัสสินค้า: 3</p>
+            <p>สมาร์ทโฟนกล้องสวย</p>
+            <h3>฿20,000</h3>
+        <a href="" class="button">ดูรายละเอียด</a>
+        </section>
+
+        <section class="product img">
+            <img src="{{ url_for('static', filename='imgs/smartWatch.png') }}" alt="สินค้า 4">
+            <h3>สมาร์ทวอท</h3>
+            <p>รหัสสินค้า: 4</p>
+            <p>สมาร์ทวอทดูดีมีสไตล์</p>
+            <h3>฿1,500</h3>
+        <a href="" class="button">ดูรายละเอียด</a>
+        </section>
+        </div>
+    </section>
+    
+</body>
+</html>
