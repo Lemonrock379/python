@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mystyle.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ product.name }} - รายละเอียดสินค้า</title>
+</head>
+<body>
+    <header>
+        <h1>{{ product.name }}</h1>
+        <p>หมวดหมู่: {{ product.category }}</p>
+    </header>
+
+    <main>
+        <div class="product-detail">
+            <section>
+            <img width="200" height="200" style="display: block; margin: 0 auto;" src="{{ url_for('static', filename='imgs/' + product.image) }}" alt="{{ product.name }}">
+            <p>รหัสสินค้า: {{ product.id }}</p>
+            <p>คำอธิบาย: {{ product.description }}</p>
+            {% if product.details %}
+                <p>รายละเอียดเพิ่มเติม: {{ product.details }}</p>
+            {% endif %}
+            <p>สินค้าคงเหลือ: {{ product.stock }} ชิ้น</p>
+            <h2>ราคา: ฿{{ "{:,}".format(product.price) }}</h2>
+            <a href="{{ url_for('index') }}" class="button">กลับไปหน้ารายการสินค้า</a>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
